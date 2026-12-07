@@ -22,9 +22,15 @@ Use the hosted MCP server with a compatible Streamable HTTP client:
 https://api.usepanes.com/mcp/agent
 ```
 
+One-line Claude Code install:
+
+```bash
+claude mcp add --transport http panes https://api.usepanes.com/mcp/agent
+```
+
 1. Follow the [MCP setup](https://usepanes.com/docs/mcp) to create an account and connect with a Panes API key. Discovery and email-code signup are available through the endpoint.
 2. Ask your agent to list templates and current prices. Choose the apps and computer size for your task. For Office work, select an Office-ready template and complete your Office sign-in in the private desktop viewer.
-3. Fund the account, start a computer, complete the task, download the results and stop the computer. Compute is prepaid and billed by the second.
+3. Fund the account, start a computer, complete the task, download the results and stop the computer. Compute is prepaid starting from $5 by card ($0.33/hr for 4 GB Windows, $0.75/hr for 16 GB with Office installed, no subscription), billed by the second.
 
 For local stdio clients, use the [manual connection](integrations/mcp/README.md) or [desktop bundle](integrations/desktop/README.md). Build with the [Python or TypeScript SDK](https://usepanes.com/docs/sdks), [LangChain](integrations/langchain/README.md) or [OpenAI Agents SDK](integrations/openai-agents/README.md).
 
@@ -46,5 +52,7 @@ The [hosted MCP catalog](https://usepanes.com/docs/mcp) also covers account sign
 [Watch the Office workflow](https://usepanes.com/examples/excel-to-powerpoint): an agent carries a monthly close through real Excel and PowerPoint on Panes, returning an editable workbook and management deck. The company and source data are fictional; the computer, apps and recorded work are real. [Inspect the task, files and validation](monthly-close/README.md).
 
 This repository contains the runnable connections and example assets. The [compact task](COMPACT_TASK.md) matches `prepare.py` and the framework clients; `python prepare.py --help` documents uploads and private viewer recovery. After your compact run, [download and verify your own files](guides/verify-office-outputs.md). Example verification commands and recorded native stages are documented in the [workflow guide](monthly-close/README.md).
+
+Inspect the server metadata and tools on the [Glama MCP connector directory](https://glama.ai/mcp/connectors/io.github.logancsack/panes) or the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.logancsack%2Fpanes/versions/latest).
 
 Panes is a product of **Renaissance Superintelligence Corporation (RSI)**. [Documentation](https://usepanes.com/docs) · [Support](https://usepanes.com/support) · [Connection issues](https://github.com/logancsack/panes-office-workflows/issues).
