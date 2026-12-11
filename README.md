@@ -29,7 +29,7 @@ claude mcp add --transport http panes https://api.usepanes.com/mcp/agent
 ```
 
 1. Follow the [MCP setup](https://usepanes.com/docs/mcp) to create an account and connect with a Panes API key. Discovery and email-code signup are available through the endpoint.
-2. Ask your agent to list templates and current prices. Choose the apps and computer size for your task. For Office work, select an Office-ready template and complete your Office sign-in in the private desktop viewer.
+2. Ask your agent to list templates and current prices. Choose the apps and computer size for your task. For Office work, select an Office-ready template and complete your Office sign-in in the private desktop viewer. Office activates only with your own Microsoft 365 plan that includes shared computer activation (Apps for enterprise, E3, E5 or Business Premium); Business Standard and Basic open view-only. See [Office and licensing](https://usepanes.com/docs/office).
 3. Fund the account, start a computer, complete the task, download the results and stop the computer. Compute is prepaid starting from $5 by card ($0.33/hr for 4 GB Windows, $0.75/hr for 16 GB with Office installed, no subscription), billed by the second.
 
 For local stdio clients, use the [manual connection](integrations/mcp/README.md) or [desktop bundle](integrations/desktop/README.md). Build with the [Python or TypeScript SDK](https://usepanes.com/docs/sdks), [LangChain](integrations/langchain/README.md) or [OpenAI Agents SDK](integrations/openai-agents/README.md).
