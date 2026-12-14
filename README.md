@@ -1,3 +1,10 @@
+<a href="https://usepanes.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/panes-dark.svg">
+    <img src="assets/panes-light.svg" alt="Panes" width="180">
+  </picture>
+</a>
+
 # Panes
 
 **Windows computers for AI agents.**
